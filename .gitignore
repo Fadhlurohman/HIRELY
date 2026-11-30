@@ -1,0 +1,18 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Backend Laravel
+backend/vendor/
+backend/.env
+backend/storage/app/resumes/*
+!backend/storage/app/resumes/.gitkeep
+backend/storage/logs/*.log
+
+# Frontend Vue
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
